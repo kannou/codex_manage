@@ -873,6 +873,7 @@ button.conversation-suggestion.is-selected .conversation-suggestion-detail {
 
 .conversation-composer-footer {
   display: flex;
+  flex-wrap: wrap;
   min-height: 30px;
   margin-top: 7px;
   gap: 8px;
@@ -882,6 +883,7 @@ button.conversation-suggestion.is-selected .conversation-suggestion-detail {
 .conversation-composer-info {
   display: flex;
   min-width: 0;
+  flex: 1 1 min-content;
   align-items: center;
   gap: 6px;
 }
@@ -972,6 +974,9 @@ body[data-reduce-motion='on'] .conversation-activity-indicator > span {
 .conversation-composer-controls {
   display: flex;
   flex: none;
+  flex-wrap: wrap;
+  max-width: 100%;
+  justify-content: flex-end;
   gap: 6px;
   margin-left: auto;
 }
